@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/style/stylee.css" />
+
+    <title>Create Note</title>
+  </head>
+  <body>
+    <header>
+      <h1>Create NoteMarvx</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="createNote.html">Create Note</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+    <main class="note-page">
+      <section class="sumbitnote">
+        <h2>Create a New Note</h2>
+        <form id="noteForm">
+          <label for="title">Title:</label><br />
+          <input type="text" id="title" name="title" required /><br /><br />
+          <label for="content"> Information:</label><br />
+          <textarea
+            id="body"
+            name="body"
+            rows="10"
+            cols="30"
+            required
+          ></textarea
+          ><br /><br />
+          <button id="savebtn" type="submit">Save Note</button>
+        </form>
+      </section>
+
+      <section class="seenote">
+        <h2>Your Notes</h2>
+        <div id="notesList"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Created By.AmarMa'ruf</p>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
